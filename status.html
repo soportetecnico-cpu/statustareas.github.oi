@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reporte de Gestión Tecnológica</title>
+  <style>
+    :root {
+      --bg1: #0f1724;
+      --bg2: #071028;
+      --card: #0b1220;
+      --accent1: #6EE7B7;
+      --accent2: #60A5FA;
+      --muted: rgba(255,255,255,0.7);
+      --border: rgba(255,255,255,0.1);
+      --text: #E8EEF7;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg1: #f3f5f9;
+        --bg2: #dbe2f0;
+        --card: #ffffff;
+        --accent1: #10B981;
+        --accent2: #2563EB;
+        --muted: #444;
+        --border: rgba(0,0,0,0.1);
+        --text: #1e293b;
+      }
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+      color: var(--text);
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: background 0.5s ease, color 0.5s ease;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      background: linear-gradient(90deg, var(--accent2), var(--accent1));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 30px;
+      margin: 20px 0;
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+      transition: background 0.5s ease, border 0.5s ease;
+      animation: fadeIn 0.6s ease forwards;
+    }
+
+    h2 {
+      color: var(--accent2);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .progress-container {
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      height: 10px;
+    }
+
+    .progress-bar {
+      height: 10px;
+      background: linear-gradient(90deg, var(--accent2), var(--accent1));
+      width: 0%;
+      border-radius: 10px;
+      transition: width 1.5s ease-in-out;
+      box-shadow: 0 0 10px rgba(96,165,250,0.4);
+    }
+
+    .percent {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>📊 Reporte de Tareas — Gestión Tecnológica</h1>
+
+  <div class="card">
+    <h2>Gestión GLPI</h2>
+    <ul>
+      <li>Complementación de usuarios <div class="progress-container"><div class="progress-bar" data-progress="83"></div></div><div class="percent">83%</div></li>
+      <li>Complementación de perfiles <div class="progress-container"><div class="progress-bar" data-progress="89"></div></div><div class="percent">89%</div></li>
+      <li>Complementación de planillas <div class="progress-container"><div class="progress-bar" data-progress="98"></div></div><div class="percent">98%</div></li>
+      <li>Complementación de proyecto <div class="progress-container"><div class="progress-bar" data-progress="50"></div></div><div class="percent">50%</div></li>
+      <li>Complementación de API para APP <div class="progress-container"><div class="progress-bar" data-progress="5"></div></div><div class="percent">5%</div></li>
+      <li>Ingreso de licencias y activos en GLPI <div class="progress-container"><div class="progress-bar" data-progress="0"></div></div><div class="percent">0%</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Capacitaciones</h2>
+    <ul>
+      <li>Complementación de GLPI <div class="progress-container"><div class="progress-bar" data-progress="95"></div></div><div class="percent">95%</div></li>
+      <li>Servicio al cliente <div class="progress-container"><div class="progress-bar" data-progress="80"></div></div><div class="percent">80%</div></li>
+      <li>Procesos empresas <div class="progress-container"><div class="progress-bar" data-progress="89"></div></div><div class="percent">89%</div></li>
+      <li>Procesos técnicos <div class="progress-container"><div class="progress-bar" data-progress="70"></div></div><div class="percent">70%</div></li>
+      <li>Gestión de encuestas <div class="progress-container"><div class="progress-bar" data-progress="95"></div></div><div class="percent">95%</div></li>
+    </ul>
+    <p><strong>📅 Implementación:</strong> Todos los <b>martes a las 4pm</b> en laboratorio para capacitaciones.</p>
+  </div>
+
+  <div class="card">
+    <h2>Gestiones y Documentación</h2>
+    <ul>
+      <li>KPIs propios de gestión (documento Diego) <div class="progress-container"><div class="progress-bar" data-progress="90"></div></div><div class="percent">90%</div></li>
+      <li>Gestión de Aerosan — Orden e Inventario <div class="progress-container"><div class="progress-bar" data-progress="60"></div></div><div class="percent">60%</div></li>
+      <li>Checklist de cada proceso <div class="progress-container"><div class="progress-bar" data-progress="80"></div></div><div class="percent">80%</div></li>
+      <li>Manuales generales <div class="progress-container"><div class="progress-bar" data-progress="50"></div></div><div class="percent">50%</div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Gestión en Proceso</h2>
+    <ul>
+      <li>Programación de las empresas y personal <span class="tag">En proceso</span></li>
+      <li>Gestión de tickets <span class="tag">En proceso</span></li>
+      <li>Levantamiento y estabilidad de las empresas (junto con Diego Salazar) <span class="tag">En proceso</span></li>
+    </ul>
+  </div>
+
+  <footer>
+    © 2025 Departamento de Tecnología — Reporte generado con diseño adaptable y moderno.
+  </footer>
+
+  <script>
+    // Animar las barras de progreso al cargar
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.progress-bar').forEach(bar => {
+        const value = bar.getAttribute('data-progress');
+        setTimeout(() => {
+          bar.style.width = value + '%';
+        }, 300);
+      });
+    });
+  </script>
+</body>
+</html>
